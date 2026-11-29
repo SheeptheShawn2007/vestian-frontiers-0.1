@@ -15,5 +15,5 @@ MonoBehaviour:
   EnemyID: 4
   Path: 2
   EnemyCount: 20
-  Spacing: 4
+  Spacing: 1
   SpawnDelay: 15
